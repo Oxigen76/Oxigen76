@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="26" viewBox="0 0 91 26">
+ <style>rect{fill:#f6f8fa;stroke:#d1d9e0}text{fill:#1f2328}@media(prefers-color-scheme:dark){rect{fill:#212830;stroke:#3d444d}text{fill:#f0f6fc}}</style>
+ <rect x=".5" y=".5" width="90" height="25" rx="4"/>
+ <path transform="translate(8 5)" d="M8 1l6 3.5v7L8 15l-6-3.5v-7L8 1M2 4.5 8 8l6-3.5M8 8v7" stroke="#df8542" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="29" y="17" font-family="Arial,sans-serif" font-size="12" font-weight="500">Tinkercad</text></svg>

@@ -53,8 +53,17 @@ Before computing, I spent about seven years as a Health & Safety Officer on cons
 
 ## <img src="assets/sections/projects.svg" width="20" alt=""> University Projects
 
-- [Smart Locker](https://github.com/Oxigen76/Smart-Locker) — A keypad-controlled lock built with an Arduino board and a servo motor
-- [I2C and UART](https://github.com/Oxigen76/I2C-UART-protocols) — Notes and Arduino examples for two serial communication protocols
+### [Smart Locker](https://github.com/Oxigen76/Smart-Locker)
+
+![Arduino](assets/badges/arduino.svg) ![C++](assets/badges/cpp.svg) ![Access Control](assets/badges/access-control.svg) ![Tinkercad](assets/badges/tinkercad.svg)
+
+An Arduino Uno checks a four-digit PIN and controls a servo latch in Tinkercad. Tests cover incorrect PINs, timeouts and servo timing.
+
+### [I2C & UART](https://github.com/Oxigen76/I2C-UART-protocols)
+
+![Arduino](assets/badges/arduino.svg) ![C++](assets/badges/cpp.svg) ![I2C](assets/badges/i2c.svg) ![UART](assets/badges/uart.svg) ![Tinkercad](assets/badges/tinkercad.svg)
+
+Four reconstructed sketches show how a button on one Arduino Uno controls an LED on another. The I2C demo sends every reading, while the UART demo sends only changes.
 
 ## <img src="assets/sections/contact.svg" width="20" alt=""> Contact
 
