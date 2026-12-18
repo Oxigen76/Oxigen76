@@ -7,7 +7,7 @@ I have no paid cybersecurity experience yet. What I can show is a degree, three 
 ## About me
 
 - **BSc Computing Technologies, First Class Honours**, University of Roehampton, 2023
-- **Google Cybersecurity Professional Certificate** (Google, via Coursera)
+- **[Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/3NTK7HV84UGM)** (Google, via Coursera)
 - **Qualys Certified Specialist**, Vulnerability Management, Detection and Response (VMDR)
 - **UNODA Cyberdiplomacy** online training (United Nations Office for Disarmament Affairs)
 - Before computing, I worked for about seven years as a Health & Safety Officer on large construction sites.
