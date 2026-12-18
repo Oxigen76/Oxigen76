@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="26" viewBox="0 0 70 26">
+  <style>rect{fill:#f6f8fa;stroke:#d1d9e0}text{fill:#1f2328}@media(prefers-color-scheme:dark){rect{fill:#212830;stroke:#3d444d}text{fill:#f0f6fc}}</style>
+  <rect x=".5" y=".5" rx="4" width="69" height="25"/>
+  <path transform="translate(8 5)" d="M1 13 6 2h4l5 11h-4l-5-4h5M6 9l2-5" stroke="#3186e1" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="29" y="17" font-family="Arial, sans-serif" font-size="12" font-weight="500">Azure</text>
+</svg>

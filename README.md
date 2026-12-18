@@ -1,50 +1,61 @@
-# Hi, I'm Dragoș Victor
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile.png">
+  <img src="assets/banner.png" alt="Dragoș Victor — Cybersecurity Graduate. Security monitoring, SIEM and log analysis." width="100%">
+</picture>
 
-I am a Computing Technologies graduate in Berkshire, UK, moving into cybersecurity. I am looking for a graduate or junior role, such as SOC Analyst or Junior Security Analyst.
+I’m a Computing Technologies graduate in Berkshire, UK, looking for a **graduate or junior SOC analyst role**. In my home labs, I collect Windows logs, investigate failed sign-ins and document what went wrong along the way.
 
-I have no paid cybersecurity experience yet. What I can show is a degree, three certificates and home labs that I documented step by step, including the parts that went wrong.
+## <img src="assets/sections/labs.svg" width="20" alt=""> Featured Security Labs
 
-## About me
+### Active Directory & Splunk on AWS
 
-- **BSc Computing Technologies, First Class Honours**, University of Roehampton, 2023
-- **[Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/3NTK7HV84UGM)** (Google, via Coursera)
-- **Qualys Certified Specialist**, Vulnerability Management, Detection and Response (VMDR)
-- **UNODA Cyberdiplomacy** online training (United Nations Office for Disarmament Affairs)
-- Before computing, I worked for about seven years as a Health & Safety Officer on large construction sites.
+![AWS](assets/badges/aws.svg) ![Splunk](assets/badges/splunk.svg) ![Active Directory](assets/badges/active-directory.svg) ![Windows Server](assets/badges/windows-server.svg) ![SPL](assets/badges/spl.svg)
 
-## Security labs
+I collected Windows event logs from a small Active Directory domain in Splunk, separated them by log type and built a dashboard to check whether each host was sending data.
 
-| Lab | What it shows | Status |
-|-----|---------------|--------|
-| [Active Directory + Splunk on AWS](https://github.com/Oxigen76/active-directory-splunk-lab) | Windows event logs from a small domain, collected in Splunk with one index per log type and a health dashboard | Log collection done. Sysmon, detection rules and attack tests are planned. |
-| [Azure Sentinel honeypot](https://github.com/Oxigen76/azure-sentinel-honeypot-lab) | Failed sign-ins on an exposed Windows VM, sent to Log Analytics and mapped in Microsoft Sentinel | Done. A guided lab that follows a public tutorial, credited in the README. |
+🟡 **In progress** · Log collection and the dashboard are working. Sysmon and detection rules are planned.
 
-<p>
-  <a href="https://github.com/Oxigen76/active-directory-splunk-lab"><img src="https://raw.githubusercontent.com/Oxigen76/active-directory-splunk-lab/main/screenshots/14-dashboard-main.png" alt="Splunk dashboard showing Windows event counts per index and host" width="49%"></a>
-  <a href="https://github.com/Oxigen76/azure-sentinel-honeypot-lab"><img src="https://raw.githubusercontent.com/Oxigen76/azure-sentinel-honeypot-lab/main/screenshots/13-map.png" alt="Microsoft Sentinel world map of failed sign-ins" width="49%"></a>
-</p>
+[![Splunk dashboard showing Windows event counts by index, throughput per host and logon events in the home lab](assets/windows-ingestion-health.png)](https://github.com/Oxigen76/active-directory-splunk-lab)
 
-**Where to start:**
+[View project](https://github.com/Oxigen76/active-directory-splunk-lab) · [Build walkthrough](https://github.com/Oxigen76/active-directory-splunk-lab/blob/main/docs/build-walkthrough.md)
 
-- [Build walkthrough](https://github.com/Oxigen76/active-directory-splunk-lab/blob/main/docs/build-walkthrough.md): the Active Directory lab in 37 screenshots, from the empty AWS network to the dashboard.
-- [Findings](https://github.com/Oxigen76/azure-sentinel-honeypot-lab/blob/main/docs/findings.md): what the honeypot data showed, and the limits of what I can conclude from it.
+---
 
-```text
-Used in these labs:
-  AWS (VPC, EC2, IAM, Systems Manager), Microsoft Azure, Log Analytics, Microsoft Sentinel,
-  Splunk Enterprise, Splunk Universal Forwarder, Active Directory, Windows Server 2022,
-  Ubuntu, PowerShell, SPL, KQL
-```
+### Microsoft Sentinel · Azure Honeypot
 
-## University projects
+![Azure](assets/badges/azure.svg) ![Microsoft Sentinel](assets/badges/sentinel.svg) ![Log Analytics](assets/badges/log-analytics.svg) ![KQL](assets/badges/kql.svg)
 
-| Project | What it is |
-|---------|------------|
-| [Smart Locker](https://github.com/Oxigen76/Smart-Locker) | A locker opened by a keypad password, built with an Arduino board and a servo motor |
-| [I2C and UART protocols](https://github.com/Oxigen76/I2C-UART-protocols) | Notes and Arduino examples for two serial communication protocols |
+In this guided lab, I used Log Analytics and Microsoft Sentinel to map failed sign-ins to a Windows VM. I looked at the timing of repeated attempts and documented what the logs could and couldn’t tell me.
 
-## Contact
+🟢 **Completed** · The PowerShell exporter and base KQL query come from [Josh Madakor’s Sentinel lab](https://github.com/joshmadakor1/Sentinel-Lab).
 
-[LinkedIn](https://www.linkedin.com/in/dragos-n-9430b1274)
+[![Microsoft Sentinel map showing the estimated source locations of failed sign-ins in the Azure home lab](assets/sentinel-map.png)](https://github.com/Oxigen76/azure-sentinel-honeypot-lab)
 
-The lab documentation is in English, with a Romanian version next to it.
+[View project](https://github.com/Oxigen76/azure-sentinel-honeypot-lab) · [Findings and limitations](https://github.com/Oxigen76/azure-sentinel-honeypot-lab/blob/main/docs/findings.md)
+
+## <img src="assets/sections/skills.svg" width="20" alt=""> Technical Skills
+
+- **Monitoring** — Splunk Enterprise, Splunk Universal Forwarder, Microsoft Sentinel, Log Analytics
+- **Cloud** — AWS (VPC, EC2, IAM, Systems Manager), Microsoft Azure
+- **Systems and identity** — Windows Server 2022, Active Directory, Ubuntu
+- **Queries and scripting** — SPL, KQL, PowerShell
+
+## <img src="assets/sections/education.svg" width="20" alt=""> Education & Certifications
+
+- **BSc Computing Technologies, First Class Honours** — University of Roehampton, 2023
+- [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/3NTK7HV84UGM) — Google via Coursera
+- **Qualys Certified Specialist** — Vulnerability Management, Detection and Response (VMDR)
+- **UNODA Cyberdiplomacy** — Online training from the United Nations Office for Disarmament Affairs
+
+## <img src="assets/sections/about.svg" width="20" alt=""> About Me
+
+Before computing, I spent about seven years as a Health & Safety Officer on construction sites in Romania. My cybersecurity experience comes from my degree, certifications and home labs. I document my labs in English and Romanian.
+
+## <img src="assets/sections/projects.svg" width="20" alt=""> University Projects
+
+- [Smart Locker](https://github.com/Oxigen76/Smart-Locker) — A keypad-controlled lock built with an Arduino board and a servo motor
+- [I2C and UART](https://github.com/Oxigen76/I2C-UART-protocols) — Notes and Arduino examples for two serial communication protocols
+
+## <img src="assets/sections/contact.svg" width="20" alt=""> Contact
+
+[Connect on LinkedIn](https://www.linkedin.com/in/dragos-n-9430b1274)
