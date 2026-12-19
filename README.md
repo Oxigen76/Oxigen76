@@ -53,6 +53,12 @@ Before computing, I spent about seven years as a Health & Safety Officer on cons
 
 ## <img src="assets/sections/projects.svg" width="20" alt=""> University Projects
 
+### [Industrial IoT Security](https://github.com/Oxigen76/industrial-iot-security-research)
+
+![BSc Dissertation](assets/badges/bsc-dissertation.svg) ![Industrial IoT](assets/badges/industrial-iot.svg) ![Edge Computing](assets/badges/edge-computing.svg) ![Cloud Security](assets/badges/cloud-security.svg)
+
+This dissertation explores how factory sensors could share readings to flag unusual activity. The study includes survey responses from 27 cybersecurity professionals.
+
 ### [Smart Locker](https://github.com/Oxigen76/Smart-Locker)
 
 ![Arduino](assets/badges/arduino.svg) ![C++](assets/badges/cpp.svg) ![Access Control](assets/badges/access-control.svg) ![Tinkercad](assets/badges/tinkercad.svg)
