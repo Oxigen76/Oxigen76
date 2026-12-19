@@ -65,6 +65,12 @@ An Arduino Uno checks a four-digit PIN and controls a servo latch in Tinkercad. 
 
 Four reconstructed sketches show how a button on one Arduino Uno controls an LED on another. The I2C demo sends every reading, while the UART demo sends only changes.
 
+### [Foodie App](https://github.com/Oxigen76/Foodie-App)
+
+![Android](assets/badges/android.svg) ![Java](assets/badges/java.svg) ![JUnit](assets/badges/junit.svg) ![Offline](assets/badges/offline.svg)
+
+An offline version of a group project for reviewing restaurants and street food. It uses fictional data, keeps edits in memory and requests no Android permissions.
+
 ## <img src="assets/sections/contact.svg" width="20" alt=""> Contact
 
 [Connect on LinkedIn](https://www.linkedin.com/in/dragos-n-9430b1274)
