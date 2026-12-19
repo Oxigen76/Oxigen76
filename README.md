@@ -42,7 +42,8 @@ In this guided lab, I used Log Analytics and Microsoft Sentinel to map failed si
 
 ## <img src="assets/sections/education.svg" width="20" alt=""> Education & Certifications
 
-- **BSc Computing Technologies, First Class Honours** — University of Roehampton, 2023
+- **BSc Computing Technologies, First Class Honours** — University of Roehampton, 2023<br>
+  Dissertation · [Industrial IoT Security](https://github.com/Oxigen76/industrial-iot-security-research)
 - [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/3NTK7HV84UGM) — Google via Coursera
 - **Qualys Certified Specialist** — Vulnerability Management, Detection and Response (VMDR)
 - **UNODA Cyberdiplomacy** — Online training from the United Nations Office for Disarmament Affairs
