@@ -5,7 +5,7 @@
 
 I’m a Computing Technologies graduate in Berkshire, UK, looking for a **graduate or junior SOC analyst role**. My practical projects cover security monitoring, Windows event analysis, network segmentation and access control. I document what went wrong, how I investigated it and how I verified each fix.
 
-[Security&nbsp;Labs](#-featured-security-labs)&nbsp;· [Technical&nbsp;Skills](#-technical-skills)&nbsp;· [Certifications](#-education--certifications)&nbsp;· [University&nbsp;Projects](#-university-projects)&nbsp;· [Contact](#-contact)
+[Security&nbsp;Labs](#user-content--featured-security-labs)&nbsp;· [Technical&nbsp;Skills](#user-content--technical-skills)&nbsp;· [Certifications](#user-content--education--certifications)&nbsp;· [University&nbsp;Projects](#user-content--university-projects)&nbsp;· [Contact](#user-content--contact)
 
 ## <img src="assets/sections/labs.svg" width="20" alt=""> Featured Security Labs
 
