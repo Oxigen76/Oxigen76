@@ -43,10 +43,10 @@ I revisited a university project to separate five user networks for a fictional 
 
 🟢 **Tested in Packet Tracer** · The router blocked pings in all 20 directions tested. All five uplink recovery tests passed.
 
-<a href="https://github.com/Oxigen76/price-cut-network-security-lab/blob/main/docs/iot-segmentation.md"><picture>
+<p><a href="https://github.com/Oxigen76/price-cut-network-security-lab/blob/main/docs/iot-segmentation.md"><picture>
   <source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="assets/price-cut-mobile.svg">
   <img width="100%" src="assets/price-cut.svg" alt="The camera could register after the rule change. The FTP test timed out before login.">
-</picture></a>
+</picture></a></p>
 
 [View project](https://github.com/Oxigen76/price-cut-network-security-lab) · [IoT case study](https://github.com/Oxigen76/price-cut-network-security-lab/blob/main/docs/iot-segmentation.md) · [Test results](https://github.com/Oxigen76/price-cut-network-security-lab/blob/main/docs/verification.md)
 
