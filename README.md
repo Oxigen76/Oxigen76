@@ -3,7 +3,9 @@
   <img src="assets/banner.png" alt="Dragoș Victor — Cybersecurity Graduate. Security monitoring, SIEM and log analysis." width="100%">
 </picture>
 
-I’m a Computing Technologies graduate in Berkshire, UK, looking for a **graduate or junior SOC analyst role**. In my home labs, I collect Windows logs, investigate failed sign-ins and document what went wrong along the way.
+I’m a Computing Technologies graduate in Berkshire, UK, looking for a **graduate or junior SOC analyst role**. My practical projects cover security monitoring, Windows event analysis, network segmentation and access control. I document what went wrong, how I investigated it and how I verified each fix.
+
+[Security&nbsp;Labs](#-featured-security-labs)&nbsp;· [Technical&nbsp;Skills](#-technical-skills)&nbsp;· [Certifications](#-education--certifications)&nbsp;· [University&nbsp;Projects](#-university-projects)&nbsp;· [Contact](#-contact)
 
 ## <img src="assets/sections/labs.svg" width="20" alt=""> Featured Security Labs
 
