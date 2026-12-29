@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="398" viewBox="0 0 1100 398">
+<title>Price-Cut · IoT access control</title>
+<desc>Traffic from the camera to the registration service on TCP 31000 was allowed after the rule change. The FTP client on a test PC in the same VLAN timed out before login.</desc>
+<defs>
+<linearGradient id="panel" x2="1" y2=".85"><stop stop-color="#102e48"/><stop offset="1" stop-color="#071a2c"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#67a0be" opacity=".23"/></pattern>
+<linearGradient id="box" x2="0" y2="1"><stop stop-color="#1b405a"/><stop offset="1" stop-color="#0f2a40"/></linearGradient>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#f3f9ff}.cap{font:bold 16px Arial;fill:#9fbed5;letter-spacing:1.9px}.small{font-size:20px;fill:#b5cde0}.label{font-size:25px;font-weight:bold}.wire{stroke-width:3;fill:none}.icon{fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}</style>
+</defs>
+<rect width="1100" height="398" rx="14" fill="url(#panel)"/><rect width="1100" height="398" rx="14" fill="url(#dots)"/>
+<path d="M42 78H1058" stroke="#34536d"/>
+<text x="42" y="50" class="cap">VLAN 70 · IoT</text>
+<text x="497" y="50" class="cap" text-anchor="middle">ROUTER</text>
+<text x="655" y="50" class="cap">VLAN 60 · SHARED SERVER</text>
+<g class="wire"><path stroke="#90b3cf" d="M330 152H399M330 296H399"/><path stroke="#4fe4c5" d="M595 152H650"/><path stroke="#ff9b91" stroke-dasharray="6 6" d="M595 296H644"/></g>
+<path d="M641 145l13 7-13 7" fill="#4fe4c5"/><path stroke="#ff9b91" stroke-width="4" d="M644 286v20"/>
+<g fill="#102c43" stroke="#44647c" stroke-width="1.5"><rect x="41" y="101" width="289" height="103" rx="13"/><rect x="41" y="244" width="289" height="104" rx="13"/></g>
+<g class="icon" stroke="#85c9ff"><rect x="66" y="139" width="34" height="26" rx="5"/><path d="m100 147 14-8v26l-14-8z"/><circle cx="77" cy="149" r="2"/><rect x="66" y="277" width="47" height="30" rx="3"/><path d="M89 307v8m-13 0h26"/></g>
+<text x="133" y="146" class="label">Camera</text><text x="133" y="177" class="small">Registration</text>
+<text x="133" y="289" class="label">Test PC</text><text x="133" y="320" class="small">FTP client</text>
+<rect x="396" y="101" width="202" height="247" rx="14" fill="url(#box)" stroke="#5380a0" stroke-width="1.5"/>
+<g transform="translate(497 184)"><path d="M-40-30 0-45 40-30v29q0 31-40 51-40-20-40-51z" fill="#103449" stroke="#5bded3" stroke-width="3"/><path class="icon" d="M-19-10h38M-19 8h38" stroke="#78efdf"/><g stroke="#78efdf" stroke-width="3" fill="#103449"><circle cx="8" cy="-10" r="5"/><circle cx="-8" cy="8" r="5"/></g></g>
+<text x="497" y="277" class="label" text-anchor="middle">IOT_IN</text><text x="497" y="306" class="small" text-anchor="middle">Inbound ACL</text>
+<rect x="660" y="101" width="398" height="103" rx="13" fill="#0d393f" stroke="#297b75" stroke-width="1.5"/>
+<rect x="660" y="244" width="398" height="104" rx="13" fill="#372933" stroke="#955557" stroke-width="1.5"/>
+<g class="icon" stroke="#62eed2"><circle cx="704" cy="152" r="19"/><path d="m695 152 6 6 12-13"/></g>
+<g class="icon" stroke="#ff9b91"><circle cx="704" cy="296" r="19"/><path d="M704 285v12l8 4"/></g>
+<text x="746" y="146" class="label" style="fill:#77edd5">Registration allowed</text>
+<text x="746" y="177" class="small">TCP 31000</text>
+<text x="746" y="289" class="label" style="fill:#ffafa3">Timed out before login</text>
+<text x="746" y="320" class="small">TCP 21</text>
+</svg>
