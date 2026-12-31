@@ -43,6 +43,23 @@ In this guided lab, I used Log Analytics and Microsoft Sentinel to map failed si
 
 ---
 
+### Quiet Dashboard Lab · Log Analysis
+
+![Linux](assets/badges/linux.svg) ![auditd](assets/badges/auditd.svg) ![rsyslog](assets/badges/rsyslog.svg) ![Sigma](assets/badges/sigma.svg)
+
+I paused log forwarding between two Linux VMs and compared their logs with Python. The collector received 11 of 47 audit events and missed the one that matched the Sigma rule.
+
+🟢 **Completed** · All 36 missing events arrived after forwarding resumed. The matching event (552) arrived 63 seconds late.
+
+<p><a href="https://github.com/Oxigen76/quiet-dashboard-lab"><picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="assets/quiet-dashboard-mobile.svg">
+  <img width="100%" src="assets/quiet-dashboard.svg" alt="Event 552 was recorded at 02:20:36 UTC and reached the collector at 02:21:39, 63 seconds later.">
+</picture></a></p>
+
+[View project](https://github.com/Oxigen76/quiet-dashboard-lab) · [Outage report](https://github.com/Oxigen76/quiet-dashboard-lab/blob/main/sample-evidence/test-3-during-outage/report.md) · [Recovery report](https://github.com/Oxigen76/quiet-dashboard-lab/blob/main/sample-evidence/test-3-after-recovery/report.md)
+
+---
+
 ### Price-Cut · Network Security Lab
 
 ![Cisco Packet Tracer](assets/badges/cisco-packet-tracer.svg) ![VLANs](assets/badges/vlans.svg) ![IPv4 ACLs](assets/badges/ipv4-acls.svg) ![STP](assets/badges/stp.svg) ![IoT Security](assets/badges/iot-security.svg)
