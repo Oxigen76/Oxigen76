@@ -78,10 +78,11 @@ I revisited a university project to separate five user networks for a fictional 
 ## <img src="assets/sections/skills.svg" width="20" alt=""> Technical Skills
 
 - **Monitoring** — Splunk Enterprise, Splunk Universal Forwarder, Microsoft Sentinel, Log Analytics
+- **Linux logging and detection** — auditd, rsyslog, Sigma
 - **Networking and security** — VLAN segmentation, inter-VLAN routing, IPv4 ACLs and STP troubleshooting in Cisco Packet Tracer
 - **Cloud** — AWS (VPC, EC2, IAM, Systems Manager), Microsoft Azure
 - **Systems and identity** — Windows Server 2022, Active Directory, Ubuntu
-- **Queries and scripting** — SPL, KQL, PowerShell
+- **Queries and scripting** — SPL, KQL, PowerShell, Python (log analysis)
 
 ## <img src="assets/sections/education.svg" width="20" alt=""> Education & Certifications
 
