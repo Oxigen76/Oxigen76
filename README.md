@@ -17,7 +17,10 @@ I collected Windows event logs from a small Active Directory domain in Splunk, s
 
 🟡 **In progress** · Log collection and the dashboard are working. Sysmon and detection rules are planned.
 
-[![Splunk dashboard showing Windows event counts by index, throughput per host and logon events in the home lab](assets/windows-ingestion-health.png)](https://github.com/Oxigen76/active-directory-splunk-lab)
+<p><a href="https://github.com/Oxigen76/active-directory-splunk-lab"><picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="assets/windows-ingestion-health-mobile.png">
+  <img width="100%" src="assets/windows-ingestion-health.png" alt="Splunk logon chart. Event 4624 counts over 24 hours were 809 on Win-DC01 and 9 on Win-Test.">
+</picture></a></p>
 
 [View project](https://github.com/Oxigen76/active-directory-splunk-lab) · [Build walkthrough](https://github.com/Oxigen76/active-directory-splunk-lab/blob/main/docs/build-walkthrough.md)
 
@@ -31,7 +34,10 @@ In this guided lab, I used Log Analytics and Microsoft Sentinel to map failed si
 
 🟢 **Completed** · The PowerShell exporter and base KQL query come from [Josh Madakor’s Sentinel lab](https://github.com/joshmadakor1/Sentinel-Lab).
 
-[![Microsoft Sentinel map showing the estimated source locations of failed sign-ins in the Azure home lab](assets/sentinel-map.png)](https://github.com/Oxigen76/azure-sentinel-honeypot-lab)
+<p><a href="https://github.com/Oxigen76/azure-sentinel-honeypot-lab"><picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="assets/sentinel-map-mobile.png">
+  <img width="100%" src="assets/sentinel-map.png" alt="Microsoft Sentinel map of 339 failed sign-ins grouped by estimated source IP location.">
+</picture></a></p>
 
 [View project](https://github.com/Oxigen76/azure-sentinel-honeypot-lab) · [Findings and limitations](https://github.com/Oxigen76/azure-sentinel-honeypot-lab/blob/main/docs/findings.md)
 
