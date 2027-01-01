@@ -85,12 +85,12 @@ I reviewed the SK Telecom and Salt Typhoon cases and proposed five security prio
 
 **Independent study** · I started this research after *Path to Telecom Security*, a Women4Cyber Foundation course powered by Nokia.
 
-<p><a href="https://raw.githubusercontent.com/Oxigen76/Oxigen76/main/reports/telecom-security-report.pdf#page=14"><picture>
+<p><a href="https://dragosvictor.co.uk/telecom-security/first-90-days"><picture>
   <source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="assets/telecom-90-days-mobile.svg">
   <img width="100%" src="assets/telecom-90-days.svg" alt="Proposed plan for a fictional UK operator. Days 1–30: inventory. Days 31–60: ownership and risk review. Days 61–90: access fixes and one threat hunt.">
 </picture></a></p>
 
-[Read the study](https://dragosvictor.co.uk/telecom-security) · [Full report (PDF, 16 pages)](reports/telecom-security-report.pdf) · [Quiet Dashboard Lab](https://github.com/Oxigen76/quiet-dashboard-lab)
+[Read online](https://dragosvictor.co.uk/telecom-security) · [Download PDF (16 pages)](https://raw.githubusercontent.com/Oxigen76/Oxigen76/main/reports/telecom-security-report.pdf) · [Practical lab](https://github.com/Oxigen76/quiet-dashboard-lab)
 
 ## <img src="assets/sections/skills.svg" width="20" alt=""> Technical Skills
 
