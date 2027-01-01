@@ -5,7 +5,7 @@
 
 I’m a Computing Technologies graduate in Berkshire, UK, looking for a **graduate or junior SOC analyst role**. My practical projects cover security monitoring, Windows event analysis, network segmentation and access control. I document what went wrong, how I investigated it and how I verified each fix.
 
-[Security&nbsp;Labs](#user-content--featured-security-labs)&nbsp;· [Technical&nbsp;Skills](#user-content--technical-skills)&nbsp;· [Certifications](#user-content--education--certifications)&nbsp;· [University&nbsp;Projects](#user-content--university-projects)&nbsp;· [Contact](#user-content--contact)
+[Security&nbsp;Labs](#user-content--featured-security-labs)&nbsp;· [Research](#user-content--research--technical-writing)&nbsp;· [Technical&nbsp;Skills](#user-content--technical-skills)&nbsp;· [Certifications](#user-content--education--certifications)&nbsp;· [University&nbsp;Projects](#user-content--university-projects)&nbsp;· [Contact](#user-content--contact)
 
 ## <img src="assets/sections/labs.svg" width="20" alt=""> Featured Security Labs
 
@@ -74,6 +74,23 @@ I revisited a university project to separate five user networks for a fictional 
 </picture></a></p>
 
 [View project](https://github.com/Oxigen76/price-cut-network-security-lab) · [IoT case study](https://github.com/Oxigen76/price-cut-network-security-lab/blob/main/docs/iot-segmentation.md) · [Test results](https://github.com/Oxigen76/price-cut-network-security-lab/blob/main/docs/verification.md)
+
+## <img src="assets/sections/research.svg" width="20" alt=""> Research & Technical Writing
+
+### Telecom Security · What&nbsp;Would&nbsp;I&nbsp;Fix&nbsp;First?
+
+![Telecom](assets/badges/telecom.svg) ![CTI](assets/badges/cti.svg) ![Risk assessment](assets/badges/risk-assessment.svg)
+
+I reviewed the SK Telecom and Salt Typhoon cases and proposed five security priorities for a fictional UK mobile operator. I’d start by identifying who owns each service account and certificate.
+
+**Independent study** · I started this research after *Path to Telecom Security*, a Women4Cyber Foundation course powered by Nokia.
+
+<p><a href="https://raw.githubusercontent.com/Oxigen76/Oxigen76/main/reports/telecom-security-report.pdf#page=14"><picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="assets/telecom-90-days-mobile.svg">
+  <img width="100%" src="assets/telecom-90-days.svg" alt="Proposed plan for a fictional UK operator. Days 1–30: inventory. Days 31–60: ownership and risk review. Days 61–90: access fixes and one threat hunt.">
+</picture></a></p>
+
+[Read the study](https://dragosvictor.co.uk/telecom-security) · [Full report (PDF, 16 pages)](reports/telecom-security-report.pdf) · [Quiet Dashboard Lab](https://github.com/Oxigen76/quiet-dashboard-lab)
 
 ## <img src="assets/sections/skills.svg" width="20" alt=""> Technical Skills
 

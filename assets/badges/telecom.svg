@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="26" viewBox="0 0 87 26">
+<style>rect{fill:#f6f8fa;stroke:#d1d9e0}text{fill:#1f2328}@media(prefers-color-scheme:dark){rect{fill:#212830;stroke:#3d444d}text{fill:#f0f6fc}}</style>
+<rect x=".5" y=".5" rx="4" width="86" height="25"/>
+<g transform="translate(8,5)"><path d="M8 6v2L5 15l3-1.6 3 1.6L8 8M5 3Q2 5.5 5 8M11 3Q14 5.5 11 8M2.8 1Q-1 5.5 2.8 10M13.2 1Q17 5.5 13.2 10" stroke="#2684dc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text x="29" y="17" font-family="Arial,sans-serif" font-size="12" font-weight="500">Telecom</text></svg>
