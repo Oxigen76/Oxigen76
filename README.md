@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile.webp">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="assets/banner-mobile.webp">
   <img src="assets/banner.png" alt="Dragoș Victor — Cybersecurity Graduate. Security monitoring, SIEM and log analysis." width="100%">
 </picture>
 
