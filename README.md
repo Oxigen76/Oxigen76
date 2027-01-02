@@ -92,6 +92,11 @@ I reviewed the SK Telecom and Salt Typhoon cases and proposed five security prio
 
 [Read&nbsp;online](https://dragosvictor.co.uk/telecom-security)&nbsp;· [Download&nbsp;PDF](https://raw.githubusercontent.com/Oxigen76/Oxigen76/main/reports/telecom-security-report.pdf)&nbsp;· [Practical&nbsp;lab](https://github.com/Oxigen76/quiet-dashboard-lab)
 
+### Satellite Communications and Privacy
+
+<p>Each article examines published research on satellite traffic and includes a fictional incident handover.</p>
+<p align="center"><a href="https://dragosvictor.co.uk/blog/satellite-email-privacy"><picture><source media="(max-width: 430px), (min-width: 1064px) and (max-width: 1279px)" srcset="assets/satellite-email-privacy-compact.svg"><img src="assets/satellite-email-privacy.svg" alt="Part 1 · Email privacy · 4 min read. Can a sign-in log tell you whether an email was encrypted in transit?"></picture></a> &#8194; <a href="https://dragosvictor.co.uk/blog/in-flight-wifi-privacy"><picture><source media="(max-width: 430px), (min-width: 1064px) and (max-width: 1279px)" srcset="assets/in-flight-wifi-privacy-compact.svg"><img src="assets/in-flight-wifi-privacy.svg" alt="Part 2 · In-flight Wi-Fi · 5 min read. Does a DNS lookup prove that a passenger visited a bank’s website?"></picture></a></p>
+
 ## <img src="assets/sections/skills.svg" width="20" alt=""> Technical Skills
 
 - **Monitoring** — Splunk Enterprise, Splunk Universal Forwarder, Microsoft Sentinel, Log Analytics
